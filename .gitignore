@@ -1,0 +1,12 @@
+# Python test artifacts
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local tools and desktop metadata
+.model-desk/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
